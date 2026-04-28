@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warung Nasi Sunda</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2e7d32;
+    color: white;
+    padding: 15px 30px;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") left,
+        url("https://images.unsplash.com/photo-1555939594-58d7cb561ad1") center,
+        url("https://images.unsplash.com/photo-1604908177522-40f3f1b7c8f3") right;
+
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: overlay;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+/* MENU */
+.menu {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ICON FOOD */
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background: #2e7d32;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+</style>
+
+</head>
+
+<body>
+
+   <header>
+    <h1>Warung Nasi Sunda</h1>
+
+    <nav>
+        <a href="#menu">Menu</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#contact">Hubungi Kami</a>
+    </nav>
+</header>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <section id="about" style="padding:60px 20px; text-align:center;">
+    <h2>Tentang Kami</h2>
+    <p style="max-width:700px; margin:auto;">
+        Warung Nasi Sunda adalah usaha makanan khas Sunda dengan cita rasa autentik,
+        segar, dan harga terjangkau.
+    </p>
+</section>
+    <div>
+        <h2>Nikmati Nasi Sunda Asli</h2>
+        <p>Lezat, hangat, dan siap antar ke rumah</p>
+    </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu">
+    <section id="contact" style="padding:60px 20px; text-align:center; background:#e8f5e9;">
+    <h2>Hubungi Kami</h2>
+    <p>Alamat: Jl. Hj Jasirin No. 12</p>
+    <p>WhatsApp: 085814628631</p>
+
+    <a href="https://wa.me/6285814628631" target="_blank">
+        <button style="padding:10px 20px; border:none; background:#2e7d32; color:white; border-radius:5px;">
+            Chat WhatsApp
+        </button>
+    </a>
+</section>
+    <h2>Menu Kami</h2>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <div class="icon">🍚</div>
+            <h3>Nasi Timbel</h3>
+            <p>Rp 15.000</p>
+            <button>Beli</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🍗</div>
+            <h3>Ayam Goreng</h3>
+            <p>Rp 18.000</p>
+            <button>Beli</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🐟</div>
+            <h3>Ikan Bakar</h3>
+            <p>Rp 20.000</p>
+            <button>Beli</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌶️</div>
+            <h3>Sambal</h3>
+            <p>Rp 5.000</p>
+            <button>Beli</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🍢</div>
+            <h3>Tahu Tempe</h3>
+            <p>Rp 5.000</p>
+            <button>Beli</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🍲</div>
+            <h3>Soto Sunda</h3>
+            <p>Rp 12.000</p>
+            <button>Beli</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🥬</div>
+            <h3>Sayur Asem</h3>
+            <p>Rp 10.000</p>
+            <button>Beli</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🥩</div>
+            <h3>Empal Gepuk</h3>
+            <p>Rp 22.000</p>
+            <button>Beli</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🍛</div>
+            <h3>Nasi Uduk</h3>
+            <p>Rp 14.000</p>
+            <button>Beli</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🥗</div>
+            <h3>Lalapan</h3>
+            <p>Rp 6.000</p>
+            <button>Beli</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p><b>Warung Nasi Sunda</b></p>
+    <p>Jl. Hj Jasirin No. 12</p>
+    <p>WhatsApp: 085814628631</p>
+    <p>© 2026</p>
+</footer>
+
+</body>
+</html>
